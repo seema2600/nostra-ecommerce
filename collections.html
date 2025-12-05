@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nostra - Collections</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Nostra</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="collections.html" class="active">Collections</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">Collections</h1>
+
+        <!-- Search + Filter Section -->
+        <div class="search-filter-section">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+          />
+
+          <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="men">Men</button>
+            <button class="filter-btn" data-filter="women">Women</button>
+            <button class="filter-btn" data-filter="kids">Kids</button>
+            <button class="filter-btn" data-filter="accessories">Accessories</button>
+          </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="productsGrid">
+          <!-- Each product needs data-name and data-category -->
+          <article
+            class="product-card"
+            data-name="classic white t-shirt"
+            data-category="men"
+          >
+            <div class="product-image">
+                <img src="images/men-tshirt.jpg">
+            </div>
+            
+            <h3>Classic White T-Shirt</h3>
+            <p class="product-category">Men</p>
+            <p class="product-price">₹499</p>
+          </article>
+
+          <article
+            class="product-card"
+            data-name="black slim fit jeans"
+            data-category="men"
+          >
+            <div class="product-image">
+                <img src="images/men-jeans.jpg">
+            </div>
+            <h3>Black Slim Fit Jeans</h3>
+            <p class="product-category">Men</p>
+            <p class="product-price">₹1,299</p>
+          </article>
+
+          <article
+            class="product-card"
+            data-name="floral summer dress"
+            data-category="women"
+          >
+            <div class="product-image">
+                <img src="images/women-dress.jpg">
+            </div>
+            <h3>Floral Summer Dress</h3>
+            <p class="product-category">Women</p>
+            <p class="product-price">₹999</p>
+          </article>
+
+          <article
+            class="product-card"
+            data-name="women casual top"
+            data-category="women"
+          >
+            <div class="product-image">
+                <img src="images/women-top.jpg">
+            </div>
+            <h3>Women Casual Top</h3>
+            <p class="product-category">Women</p>
+            <p class="product-price">₹799</p>
+          </article>
+
+          <article
+            class="product-card"
+            data-name="kids hoodie"
+            data-category="kids"
+          >
+            <div class="product-image">
+                <img src="images/kids-hoodie.jpg">
+            </div>
+            <h3>Kids Hoodie</h3>
+            <p class="product-category">Kids</p>
+            <p class="product-price">₹699</p>
+          </article>
+
+          <article
+            class="product-card"
+            data-name="cartoon print t-shirt"
+            data-category="kids"
+          >
+            <div class="product-image">
+                <img src="images/kids-tshirt.jpg">
+            </div>
+            <h3>Cartoon Print T-Shirt</h3>
+            <p class="product-category">Kids</p>
+            <p class="product-price">₹499</p>
+          </article>
+
+          <article
+            class="product-card"
+            data-name="minimalist wristwatch"
+            data-category="accessories"
+          >
+            <div class="product-image">
+                <img src="images/wristwatch.jpg">
+            </div>
+            <h3>Minimalist Wristwatch</h3>
+            <p class="product-category">Accessories</p>
+            <p class="product-price">₹1,499</p>
+          </article>
+
+          <article
+            class="product-card"
+            data-name="leather backpack"
+            data-category="accessories"
+          >
+            <div class="product-image">
+                <img src="images/backpack.jpg">
+            </div>
+            <h3>Leather Backpack</h3>
+            <p class="product-category">Accessories</p>
+            <p class="product-price">₹1,999</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Nostra. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>>
